@@ -44,3 +44,5 @@ Meta
 /app/generated/prisma
 
 /app/generated/prisma
+
+/lib/generated/prisma
