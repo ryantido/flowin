@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import { Work_Sans, Sora } from "next/font/google";
+import { Sora, Work_Sans } from "next/font/google";
 import "./globals.css";
+import { Toaster } from "@/components/ui/sonner";
 
 const sora = Sora({
   variable: "--font-sora",
@@ -24,7 +25,10 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${workSans.className} ${sora.variable} antialiased`}>
-        <main className="container mx-auto p-4 md:p-6">{children}</main>
+        <main className="container mx-auto p-4 md:p-6 flex flex-col items-center justify-center min-h-screen">
+          {children}
+        </main>
+        <Toaster position="bottom-right" duration={5000} />
       </body>
     </html>
   );
